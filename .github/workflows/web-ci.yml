@@ -56,13 +56,13 @@ jobs:
 
       - name: Install pnpm
         if: steps.changes.outputs.should_run == 'true'
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.6.0
 
       - name: Setup Node.js
         if: steps.changes.outputs.should_run == 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: "pnpm"
@@ -126,13 +126,13 @@ jobs:
 
       - name: Install pnpm
         if: steps.changes.outputs.should_run == 'true'
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.6.0
 
       - name: Setup Node.js
         if: steps.changes.outputs.should_run == 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: "pnpm"
@@ -214,13 +214,13 @@ jobs:
 
       - name: Install pnpm
         if: steps.changes.outputs.should_run == 'true'
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.6.0
 
       - name: Setup Node.js
         if: steps.changes.outputs.should_run == 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: "pnpm"
@@ -289,13 +289,13 @@ jobs:
 
       - name: Install pnpm
         if: steps.changes.outputs.should_run == 'true'
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.6.0
 
       - name: Setup Node.js
         if: steps.changes.outputs.should_run == 'true'
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: "pnpm"
@@ -325,12 +325,12 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.6.0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: "pnpm"
