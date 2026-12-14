@@ -73,8 +73,8 @@
     "@hamrah/shared": "workspace:*",
     "@oslojs/crypto": "1.0.1",
     "@oslojs/encoding": "1.1.0",
-    "@simplewebauthn/browser": "^14.0.0",
+    "@simplewebauthn/browser": "^14.2.0",
     "arctic": "3.7.0",
-    "jose": "6.2.12"
+    "jose": "6.3.1"
   }
 }
